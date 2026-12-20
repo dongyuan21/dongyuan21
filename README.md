@@ -29,16 +29,6 @@
 - **Paid UA**: A cloud agent tests creatives on Meta and TikTok, launches ads, collects performance, and explains anomalies in the daily report
 - **Resume**: [English CV](https://dongyuan21.github.io/resume/) · [中文 PDF](https://github.com/dongyuan21/dongyuan21/blob/main/resume-zh.pdf)
 
-### 📄 Technical Report
-
-**A Reusable Production System for Casual Puzzle Game Ad Creatives**  
-*Design, Implementation, and Production Practice*  
-Dongyuan Li, Yuwei Liu · 2026
-
-**[arXiv:2612.17416](https://arxiv.org/abs/2612.17416)** · **[English reading edition](https://github.com/dongyuan21/dongyuan21/blob/main/papers/melo-gcs-technical-report-en.pdf)** · **[中文阅读版](https://github.com/dongyuan21/dongyuan21/blob/main/papers/melo-gcs-technical-report-zh.pdf)**
-
-Published on arXiv on 20 September 2026 (cs.HC). The PDFs in this repository are illustrated reading editions of that manuscript. Figures are explanatory redraws, and original case screenshots are not reproduced. Edition notes are included in both PDFs.
-
 ### 🎬 Ad Creative Pipeline
 
 A UA creative is **hook + gameplay**.
@@ -56,6 +46,16 @@ The hook and the gameplay body meet in the finished cut. [nanoAuralRuntime](http
 <p align="center">
   <a href="./creative-pipeline.excalidraw">Open the Excalidraw source</a>
 </p>
+
+#### Technical Report
+
+**A Reusable Production System for Casual Puzzle Game Ad Creatives**  
+*Design, Implementation, and Production Practice*  
+Dongyuan Li, Yuwei Liu · 2026
+
+**[arXiv:2612.17416](https://arxiv.org/abs/2612.17416)** · **[English reading edition](https://github.com/dongyuan21/dongyuan21/blob/main/papers/melo-gcs-technical-report-en.pdf)** · **[中文阅读版](https://github.com/dongyuan21/dongyuan21/blob/main/papers/melo-gcs-technical-report-zh.pdf)**
+
+Published on arXiv on 20 September 2026 (cs.HC). The PDFs in this repository are illustrated reading editions of that manuscript. Figures are explanatory redraws, and original case screenshots are not reproduced. Edition notes are included in both PDFs.
 
 ### 💪 Strength Beyond Code
 - **Olympic Weightlifting**: Snatch **70kg** | Clean & Jerk **90kg** | Power Clean **100kg**

@@ -25,16 +25,6 @@
 - **广告投放**：云端 Agent 在 Meta 和 TikTok 上做素材测试，自动投放，回收效果，并在日报里解释异常。
 - **简历**：[英文页](https://dongyuan21.github.io/resume/) · [中文 PDF](https://github.com/dongyuan21/dongyuan21/blob/main/resume-zh.pdf)
 
-### 📄 技术报告
-
-**面向消除类游戏广告素材的可复用生产系统**  
-*系统设计、实现与生产实践*  
-Dongyuan Li、Yuwei Liu · 2026
-
-**[arXiv:2612.17416](https://arxiv.org/abs/2612.17416)** · **[中文阅读版](https://github.com/dongyuan21/dongyuan21/blob/main/papers/melo-gcs-technical-report-zh.pdf)** · **[English reading edition](https://github.com/dongyuan21/dongyuan21/blob/main/papers/melo-gcs-technical-report-en.pdf)**
-
-2026 年 9 月 20 日发表于 arXiv（cs.HC）。仓库里的 PDF 是同一篇稿件的插图阅读版：图是按正文重绘的解释性示意图，未收录原始案例截图，说明见 PDF 首页。
-
 ### 🎬 广告素材生产流程
 
 一条投放素材由 **片头钩子 + 玩法正片** 组成。
@@ -52,6 +42,16 @@ Dongyuan Li、Yuwei Liu · 2026
 <p align="center">
   <a href="./creative-pipeline.excalidraw">查看 Excalidraw 图源</a>
 </p>
+
+#### 技术报告
+
+**面向消除类游戏广告素材的可复用生产系统**  
+*系统设计、实现与生产实践*  
+Dongyuan Li、Yuwei Liu · 2026
+
+**[arXiv:2612.17416](https://arxiv.org/abs/2612.17416)** · **[中文阅读版](https://github.com/dongyuan21/dongyuan21/blob/main/papers/melo-gcs-technical-report-zh.pdf)** · **[English reading edition](https://github.com/dongyuan21/dongyuan21/blob/main/papers/melo-gcs-technical-report-en.pdf)**
+
+2026 年 9 月 20 日发表于 arXiv（cs.HC）。仓库里的 PDF 是同一篇稿件的插图阅读版：图是按正文重绘的解释性示意图，未收录原始案例截图，说明见 PDF 首页。
 
 ### 💪 代码之外
 
