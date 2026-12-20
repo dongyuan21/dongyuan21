@@ -15,19 +15,15 @@
   <a href="https://github.com/dongyuan21/nanoAuralRuntime" target="_blank">
     <img src="https://img.shields.io/badge/nanoAuralRuntime-audio-blue?logo=audiomack&logoColor=white" alt="nanoAuralRuntime 音频系统">
   </a>
-  <a href="https://github.com/dongyuan21/mjbcbb-iaa-data-agent" target="_blank">
-    <img src="https://img.shields.io/badge/Data_Agent-IAA-green?logo=databricks&logoColor=white" alt="IAA 数据分析 Agent">
-  </a>
 </p>
 
 ---
 
 ### 🔭 正在做的事
 
-- **消除类休闲游戏**：构建 [Melo](https://dongyuan21.github.io/melo-game-creative-studio/)（[源码](https://github.com/dongyuan21/melo-game-creative-studio)），用于素材导入、棋盘与玩法编排、3D 渲染和视频导出。
-- **用户增长**：从 0 到 1 建设海外激励平台，涉及任务系统、裂变机制和 SEO 流量，并围绕 ROI、成本与资金损失控制持续迭代。
-- **广告投放**：负责休闲游戏的 IAA 用户获取，结合消耗和 ROI 迭代广告素材。
-- **AI Agent**：建设面向投放业务的只读 Data Agent，通过运行时约束、受治理 SQL 和可追溯依据输出分析报告。
+- **休闲游戏素材**：[Melo](https://dongyuan21.github.io/melo-game-creative-studio/)（[源码](https://github.com/dongyuan21/melo-game-creative-studio)）是下面这条链路里的三消工作台和 CLI。Agent 从设计源文件复用动画和材质，或按参考视频做成可编辑工程。一次批量里，2 小时导出 72 条视频，50 条通过内审并投放，单条模型调用费低于 1 美元。论文：[arXiv:2612.17416](https://arxiv.org/abs/2612.17416)
+- **广告投放**：云端 Agent 在 Meta 和 TikTok 上做素材测试，自动投放，回收效果，并在日报里解释异常。
+- **简历**：[英文页](https://dongyuan21.github.io/resume/) · [English PDF](https://github.com/dongyuan21/dongyuan21/blob/main/resume-en.pdf) · [中文 PDF](https://github.com/dongyuan21/dongyuan21/blob/main/resume-zh.pdf)
 
 ### 📄 技术报告
 
@@ -35,21 +31,19 @@
 *系统设计、实现与生产实践*  
 Dongyuan Li、Yuwei Liu · 2026
 
-**[中文版 PDF](https://github.com/dongyuan21/dongyuan21/blob/main/papers/melo-gcs-technical-report-zh.pdf)** · **[English PDF](https://github.com/dongyuan21/dongyuan21/blob/main/papers/melo-gcs-technical-report-en.pdf)**
+**[arXiv:2612.17416](https://arxiv.org/abs/2612.17416)** · **[中文阅读版](https://github.com/dongyuan21/dongyuan21/blob/main/papers/melo-gcs-technical-report-zh.pdf)** · **[English reading edition](https://github.com/dongyuan21/dongyuan21/blob/main/papers/melo-gcs-technical-report-en.pdf)**
 
-两版均根据 2026 年 9 月 20 日最终稿重新排版，提供完整正文、目录和图表。配图为依据正文重绘的解释性示意图，未重现原始案例截图；具体说明见 PDF 首页。本页展示作者技术报告，不标注为 arXiv 已发表版本。
+2026 年 9 月 20 日发表于 arXiv（cs.HC）。仓库里的 PDF 是同一篇稿件的插图阅读版：图是按正文重绘的解释性示意图，未收录原始案例截图，说明见 PDF 首页。
 
 ### 🎬 广告素材生产流程
 
 一条投放素材由 **片头钩子 + 玩法正片** 组成。
 
-**片头**通过面向用户的制作流程批量改编，这部分不在当前 GitHub 中。**玩法正片**基于 [melo-game-creative-studio](https://dongyuan21.github.io/melo-game-creative-studio/) 制作：导入素材、编排棋盘与玩法、进行 3D 渲染，再导出视频。Melo 同时提供 CLI，供 Agent 调用。
+**片头**在面向用户的流程里批量制作，不在这个仓库里。**玩法正片**在 [melo-game-creative-studio](https://dongyuan21.github.io/melo-game-creative-studio/) 里完成。Agent 从设计源文件进入，复用动画和材质，或把参考视频做成可编辑工程。Chromium 逐帧渲染并导出视频。
 
-当浏览器渲染无法满足设计要求时，Melo 导出 JSON，由 Agent 转入 After Effects／Blender 原生工程继续制作。[ae-blender-skill](https://github.com/dongyuan21/ae-blender-skill) 支持专业源工程的处理，将其中适用的动画与素材整理为可复用元素，再用于 Melo 的后续制作。
+浏览器成片不够时，Melo 导出 JSON，Agent 转成 After Effects 或 Blender 工程。[ae-blender-skill](https://github.com/dongyuan21/ae-blender-skill) 把这些源文件拆成可复用元素，再送回 Melo。
 
-这套循环希望减少两类重复劳动：**逐镜头手工调整动画**，以及 **逐个手工摆放棋盘和牌堆**。
-
-消除类游戏的音效由 [nanoAuralRuntime](https://github.com/dongyuan21/nanoAuralRuntime) 生成。
+片头和玩法正片汇合成片。[nanoAuralRuntime](https://github.com/dongyuan21/nanoAuralRuntime) 把 Foley 和音效混进去。
 
 <p align="center">
   <img src="./creative-pipeline.png" alt="广告素材生产流程：片头与玩法正片、Melo、专业软件 Skill 和 nanoAuralRuntime" />
@@ -69,4 +63,3 @@ Dongyuan Li、Yuwei Liu · 2026
 
 - **从三消扩展到更多玩法**：扩展 Melo 的棋盘与玩法表达，复用已有渲染和导出流程。
 - **创意与投放反馈闭环**：将消耗和 ROI 信号反馈到棋盘生成与镜头选择中。
-- **Agent 批量出片**：让 Agent 端到端调用 Melo CLI，从一份创意需求派生多个编排版本。

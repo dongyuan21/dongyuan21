@@ -139,10 +139,89 @@ def labeled(box, content, size=16, color="#0f172a"):
     return t
 
 
+SVG = """<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-labelledby="title desc">
+  <title id="title">Match-3 Ad Creative Pipeline</title>
+  <desc id="desc">片头与玩法汇合成片。设计源文件和参考视频进入 Melo，浏览器渲染是主路径；成片不够时才导出 JSON 到 AE/Blender，ae-blender-skill 把元素回流。音效由 nanoAuralRuntime 混入成片。</desc>
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#ca8a04"/>
+    </marker>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1120" height="620" fill="#ffffff"/>
+
+  <text x="560" y="36" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="26" font-weight="700" fill="#0f172a">Match-3 Ad Creative Pipeline</text>
+  <text x="560" y="60" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" fill="#64748b">素材结构 · 片头 Hook + 主体玩法 Gameplay</text>
+
+  <rect x="40" y="80" width="270" height="64" rx="12" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+  <text x="175" y="106" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700" fill="#334155">设计源文件</text>
+  <text x="175" y="128" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#64748b">动画与材质</text>
+
+  <rect x="350" y="80" width="290" height="64" rx="12" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+  <text x="495" y="106" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700" fill="#334155">参考视频</text>
+  <text x="495" y="128" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#64748b">建成可编辑工程</text>
+
+  <line x1="175" y1="144" x2="175" y2="174" stroke="#64748b" stroke-width="2" marker-end="url(#arrow-slate)"/>
+  <line x1="495" y1="144" x2="495" y2="174" stroke="#64748b" stroke-width="2" marker-end="url(#arrow-slate)"/>
+
+  <a href="https://dongyuan21.github.io/melo-game-creative-studio/" target="_blank">
+    <rect x="40" y="176" width="640" height="168" rx="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="360" y="210" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700" fill="#1e3a8a">melo-game-creative-studio</text>
+    <text x="360" y="234" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#1d4ed8">浏览器渲染 · 主路径</text>
+    <text x="360" y="266" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#1e3a8a">复用动画与材质，或按参考视频建工程</text>
+    <text x="360" y="290" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#1e3a8a">Chromium 逐帧渲染 → 导出视频</text>
+    <text x="360" y="314" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#1e3a8a">CLI for agents</text>
+  </a>
+
+  <rect x="820" y="176" width="260" height="168" rx="16" fill="#fffbeb" stroke="#ca8a04" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="950" y="208" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700" fill="#854d0e">仅当浏览器成片不够</text>
+  <text x="950" y="240" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#92400e">导出 JSON</text>
+  <text x="950" y="262" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#92400e">Agent → AE / Blender</text>
+  <a href="https://github.com/dongyuan21/ae-blender-skill" target="_blank">
+    <text x="950" y="292" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#166534">ae-blender-skill</text>
+  </a>
+  <text x="950" y="314" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#166534">拆出可复用元素</text>
+
+  <line x1="680" y1="230" x2="818" y2="230" stroke="#ca8a04" stroke-width="2" marker-end="url(#arrow-gold)"/>
+  <line x1="820" y1="312" x2="682" y2="312" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <text x="750" y="300" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#2563eb">assets 回流</text>
+
+  <rect x="40" y="388" width="250" height="78" rx="12" fill="#f8fafc" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="165" y="420" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700" fill="#334155">Hook / 片头</text>
+  <text x="165" y="444" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#64748b">C 端批量 · 不在本仓库</text>
+
+  <line x1="290" y1="427" x2="348" y2="427" stroke="#64748b" stroke-width="2" marker-end="url(#arrow-slate)"/>
+  <line x1="520" y1="344" x2="520" y2="386" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <text x="430" y="374" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#1d4ed8">玩法正片</text>
+
+  <rect x="350" y="388" width="340" height="78" rx="12" fill="#ecfeff" stroke="#0e7490" stroke-width="2"/>
+  <text x="520" y="420" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700" fill="#155e75">成片</text>
+  <text x="520" y="444" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#0f766e">片头 + 玩法正片</text>
+
+  <a href="https://github.com/dongyuan21/nanoAuralRuntime" target="_blank">
+    <rect x="350" y="500" width="340" height="72" rx="14" fill="#f3e8ff" stroke="#7c3aed" stroke-width="2"/>
+    <text x="520" y="530" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" fill="#5b21b6">nanoAuralRuntime</text>
+    <text x="520" y="552" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#6b21a8">Foley / SFX 混入成片</text>
+  </a>
+  <line x1="520" y1="466" x2="520" y2="498" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrow-purple)"/>
+</svg>
+"""
+
+
 def main():
     elements = []
 
-    title = text(40, 24, 1000, 36, "Match-3 Ad Creative Pipeline", size=28, color="#0f172a", align="center")
+    title = text(40, 16, 1040, 36, "Match-3 Ad Creative Pipeline", size=28, color="#0f172a", align="center")
     subtitle = text(
         40,
         64,
@@ -155,87 +234,62 @@ def main():
     )
     elements += [title, subtitle]
 
-    hook = rect(40, 120, 250, 250, "#f8fafc", "#64748b", dashed=True)
-    hook_t = labeled(
-        hook,
-        "Hook / Intro\n片头批量复刻\n\nC-end workflow\n调 C 端批量生产\n\n(not in GitHub)",
-        size=16,
-        color="#475569",
-    )
-    elements += [hook, hook_t]
-
-    plus = text(300, 220, 36, 36, "+", size=28, color="#94a3b8", align="center")
-    elements.append(plus)
+    source = rect(40, 80, 270, 64, "#f8fafc", "#64748b")
+    source_t = labeled(source, "设计源文件\n动画与材质", size=16, color="#334155")
+    reference = rect(350, 80, 290, 64, "#f8fafc", "#64748b")
+    reference_t = labeled(reference, "参考视频\n建成可编辑工程", size=16, color="#334155")
+    elements += [source, source_t, reference, reference_t]
+    elements.append(arrow(175, 144, 175, 176, start=source, color="#64748b"))
+    elements.append(arrow(495, 144, 495, 176, start=reference, color="#64748b"))
 
     melo = rect(
-        340,
-        120,
-        390,
-        250,
+        40,
+        176,
+        640,
+        168,
         "#dbeafe",
         "#2563eb",
         link="https://dongyuan21.github.io/melo-game-creative-studio/",
     )
     melo_t = labeled(
         melo,
-        "melo-game-creative-studio\n主体玩法模拟器骨架\n\nImport assets\nStoryboard / 牌面编排\n3D render  →  Export video\nCLI for agents",
+        "melo-game-creative-studio\n浏览器渲染 · 主路径\n复用动画与材质，或按参考视频建工程\nChromium 逐帧渲染 → 导出视频\nCLI for agents",
         size=15,
         color="#1e3a8a",
     )
-    elements += [melo, melo_t]
-
-    json_box = rect(780, 120, 260, 70, "#fef9c3", "#ca8a04")
-    json_t = labeled(json_box, "Render 不够？\nMelo 导出 JSON", size=15, color="#854d0e")
-    elements += [json_box, json_t]
-
-    agent = rect(780, 210, 260, 70, "#ffedd5", "#ea580c")
-    agent_t = labeled(agent, "Agent 解析 JSON\n→ AE / Blender 工程", size=15, color="#9a3412")
-    elements += [agent, agent_t]
-
-    skills = rect(
-        780,
-        300,
-        260,
-        70,
-        "#dcfce7",
-        "#16a34a",
-        link="https://github.com/dongyuan21/ae-c4d-skills",
+    side = rect(820, 176, 260, 168, "#fffbeb", "#ca8a04", dashed=True)
+    side_t = labeled(
+        side,
+        "仅当浏览器成片不够\n导出 JSON\nAgent → AE / Blender\nae-blender-skill\n拆出可复用元素",
+        size=15,
+        color="#854d0e",
     )
-    skills_t = labeled(skills, "ae-c4d-skills\n原子化元素 → 资产回 Melo", size=15, color="#166534")
-    elements += [skills, skills_t]
+    elements += [melo, melo_t, side, side_t]
+    elements.append(arrow(680, 230, 820, 230, start=melo, end=side, color="#ca8a04"))
+    elements.append(arrow(820, 312, 680, 312, start=side, end=melo, color="#2563eb"))
+    elements.append(text(680, 286, 140, 20, "assets 回流", size=13, color="#2563eb", align="center"))
 
-    a1 = arrow(730, 155, 780, 155, start=melo, end=json_box, color="#ca8a04")
-    a2 = arrow(910, 190, 910, 210, start=json_box, end=agent, color="#ea580c")
-    a3 = arrow(910, 280, 910, 300, start=agent, end=skills, color="#16a34a")
-    back = arrow(780, 335, 730, 335, start=skills, end=melo, color="#2563eb")
-    back_label = text(560, 310, 160, 20, "assets 回流", size=13, color="#2563eb", align="center")
-    elements += [a1, a2, a3, back, back_label]
+    hook = rect(40, 388, 250, 78, "#f8fafc", "#64748b", dashed=True)
+    hook_t = labeled(hook, "Hook / 片头\nC 端批量 · 不在本仓库", size=15, color="#334155")
+    cut = rect(350, 388, 340, 78, "#ecfeff", "#0e7490")
+    cut_t = labeled(cut, "成片\n片头 + 玩法正片", size=16, color="#155e75")
+    elements += [hook, hook_t, cut, cut_t]
+    elements.append(arrow(290, 427, 350, 427, start=hook, end=cut, color="#64748b"))
+    elements.append(arrow(520, 344, 520, 388, start=melo, end=cut, color="#2563eb"))
+    elements.append(text(400, 352, 80, 20, "玩法正片", size=13, color="#1d4ed8", align="center"))
 
     audio = rect(
+        350,
+        500,
         340,
-        410,
-        390,
-        90,
+        72,
         "#f3e8ff",
         "#7c3aed",
         link="https://github.com/dongyuan21/nanoAuralRuntime",
     )
-    audio_t = labeled(
-        audio,
-        "nanoAuralRuntime\n面向消除游戏的 Foley / SFX 生成  →  混入成片",
-        size=16,
-        color="#5b21b6",
-    )
-    mix = arrow(535, 370, 535, 410, start=melo, end=audio, color="#7c3aed")
-    elements += [audio, audio_t, mix]
-
-    p1 = rect(40, 530, 320, 56, "#ecfeff", "#0e7490")
-    p1t = labeled(p1, "拆解动画元素  ·  不再手搓每一帧", size=14, color="#155e75")
-    p2 = rect(380, 530, 320, 56, "#ecfeff", "#0e7490")
-    p2t = labeled(p2, "编排剧本 / 牌面  ·  不再手动摆格子", size=14, color="#155e75")
-    p3 = rect(720, 530, 320, 56, "#ecfeff", "#0e7490")
-    p3t = labeled(p3, "Melo CLI  ·  Agent 可直接接入", size=14, color="#155e75")
-    elements += [p1, p1t, p2, p2t, p3, p3t]
+    audio_t = labeled(audio, "nanoAuralRuntime\nFoley / SFX 混入成片", size=15, color="#5b21b6")
+    elements += [audio, audio_t]
+    elements.append(arrow(520, 466, 520, 500, start=cut, end=audio, color="#7c3aed"))
 
     doc = {
         "type": "excalidraw",
@@ -253,91 +307,8 @@ def main():
     out.write_text(json.dumps(doc, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"wrote {out} ({len(elements)} elements)")
 
-    svg = """<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 640" width="1080" height="640" role="img" aria-labelledby="title desc">
-  <title id="title">Match-3 Ad Creative Pipeline</title>
-  <desc id="desc">片头 Hook 加主体玩法 Gameplay 的素材生产链路：Melo 编排渲染，JSON 转 AE/Blender，ae-c4d-skills 沉淀资产，nanoAuralRuntime 生成音效。</desc>
-  <defs>
-    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
-    </marker>
-    <marker id="arrow-gold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M 0 0 L 10 5 L 0 10 z" fill="#ca8a04"/>
-    </marker>
-    <marker id="arrow-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M 0 0 L 10 5 L 0 10 z" fill="#ea580c"/>
-    </marker>
-    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M 0 0 L 10 5 L 0 10 z" fill="#16a34a"/>
-    </marker>
-    <marker id="arrow-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7c3aed"/>
-    </marker>
-  </defs>
-
-  <rect x="0" y="0" width="1080" height="640" fill="#ffffff"/>
-
-  <text x="540" y="36" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="26" font-weight="700" fill="#0f172a">Match-3 Ad Creative Pipeline</text>
-  <text x="540" y="64" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" fill="#64748b">素材结构 · 片头 Hook  +  主体玩法 Gameplay</text>
-
-  <rect x="40" y="96" width="250" height="268" rx="16" fill="#f8fafc" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5"/>
-  <text x="165" y="132" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="700" fill="#334155">Hook / Intro</text>
-  <text x="165" y="158" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#475569">片头批量复刻</text>
-  <text x="165" y="210" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#64748b">C-end workflow</text>
-  <text x="165" y="232" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#64748b">调 C 端批量生产</text>
-  <text x="165" y="274" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#94a3b8">(not in GitHub)</text>
-
-  <text x="315" y="240" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" fill="#94a3b8">+</text>
-
-  <a href="https://dongyuan21.github.io/melo-game-creative-studio/" target="_blank">
-    <rect x="340" y="96" width="400" height="268" rx="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
-    <text x="540" y="132" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" fill="#1e3a8a">melo-game-creative-studio</text>
-    <text x="540" y="158" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#1d4ed8">主体玩法模拟器骨架</text>
-    <text x="540" y="202" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#1e3a8a">Import assets</text>
-    <text x="540" y="224" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#1e3a8a">Storyboard / 牌面编排</text>
-    <text x="540" y="246" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#1e3a8a">3D render  →  Export video</text>
-    <text x="540" y="268" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" fill="#1e3a8a">CLI for agents</text>
-  </a>
-
-  <rect x="780" y="96" width="260" height="70" rx="12" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
-  <text x="910" y="124" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700" fill="#854d0e">Render 不够？</text>
-  <text x="910" y="144" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#854d0e">Melo 导出 JSON</text>
-
-  <rect x="780" y="196" width="260" height="70" rx="12" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
-  <text x="910" y="224" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700" fill="#9a3412">Agent 解析 JSON</text>
-  <text x="910" y="244" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#9a3412">→ AE / Blender 工程</text>
-
-  <a href="https://github.com/dongyuan21/ae-c4d-skills" target="_blank">
-    <rect x="780" y="296" width="260" height="68" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
-    <text x="910" y="322" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#166534">ae-c4d-skills</text>
-    <text x="910" y="344" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#166534">原子化元素 → 资产回 Melo</text>
-  </a>
-
-  <line x1="740" y1="131" x2="778" y2="131" stroke="#ca8a04" stroke-width="2" marker-end="url(#arrow-gold)"/>
-  <line x1="910" y1="166" x2="910" y2="194" stroke="#ea580c" stroke-width="2" marker-end="url(#arrow-orange)"/>
-  <line x1="910" y1="266" x2="910" y2="294" stroke="#16a34a" stroke-width="2" marker-end="url(#arrow-green)"/>
-  <line x1="780" y1="330" x2="742" y2="330" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow-blue)"/>
-  <text x="760" y="318" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#2563eb">assets 回流</text>
-
-  <a href="https://github.com/dongyuan21/nanoAuralRuntime" target="_blank">
-    <rect x="340" y="430" width="400" height="80" rx="14" fill="#f3e8ff" stroke="#7c3aed" stroke-width="2"/>
-    <text x="540" y="462" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700" fill="#5b21b6">nanoAuralRuntime</text>
-    <text x="540" y="486" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#6b21a8">面向消除游戏的 Foley / SFX  →  混入成片</text>
-  </a>
-  <line x1="540" y1="364" x2="540" y2="428" stroke="#7c3aed" stroke-width="2" marker-end="url(#arrow-purple)"/>
-
-  <rect x="40" y="542" width="320" height="56" rx="12" fill="#ecfeff" stroke="#0e7490" stroke-width="1.5"/>
-  <text x="200" y="576" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#155e75">拆解动画元素 · 不再手搓每一帧</text>
-
-  <rect x="380" y="542" width="320" height="56" rx="12" fill="#ecfeff" stroke="#0e7490" stroke-width="1.5"/>
-  <text x="540" y="576" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#155e75">编排剧本 / 牌面 · 不再手动摆格子</text>
-
-  <rect x="720" y="542" width="320" height="56" rx="12" fill="#ecfeff" stroke="#0e7490" stroke-width="1.5"/>
-  <text x="880" y="576" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#155e75">Melo CLI · Agent 可直接接入</text>
-</svg>
-"""
     svg_path = root / "creative-pipeline.svg"
-    svg_path.write_text(svg, encoding="utf-8")
+    svg_path.write_text(SVG, encoding="utf-8")
     print(f"wrote {svg_path}")
 
     try:
@@ -348,20 +319,20 @@ def main():
 
     # Cairo/Pango cannot resolve GitHub's ui-* stacks; remap to local CJK fonts.
     png_svg = (
-        svg.replace(
+        SVG.replace(
             'font-family="ui-sans-serif, system-ui, sans-serif"',
-            'font-family="WenQuanYi Micro Hei, Droid Sans Fallback, sans-serif"',
+            'font-family="Noto Sans CJK SC, Noto Sans CJK JP, sans-serif"',
         ).replace(
             'font-family="ui-monospace, SFMono-Regular, Menlo, monospace"',
-            'font-family="WenQuanYi Micro Hei Mono, WenQuanYi Micro Hei, monospace"',
+            'font-family="Noto Sans CJK SC, Noto Sans Mono CJK SC, monospace"',
         )
     )
     png_path = root / "creative-pipeline.png"
     cairosvg.svg2png(
         bytestring=png_svg.encode("utf-8"),
         write_to=str(png_path),
-        output_width=2160,
-        output_height=1280,
+        output_width=2240,
+        output_height=1240,
     )
     print(f"wrote {png_path}")
 
