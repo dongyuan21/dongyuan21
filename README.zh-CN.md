@@ -21,7 +21,7 @@
 
 ### 🔭 正在做的事
 
-- **休闲游戏素材**：[Melo](https://dongyuan21.github.io/melo-game-creative-studio/)（[源码](https://github.com/dongyuan21/melo-game-creative-studio)）是下面这条链路里的三消工作台和 CLI。Agent 从设计源文件复用动画和材质，或按参考视频做成可编辑工程。GPT-5.6 阶段将单条模型调用费控制在 1 美元以内，玩法合规与画面结构完整率高于当时的视频生成流程。论文：[arXiv:2612.17416](https://arxiv.org/abs/2612.17416)
+- **休闲游戏素材**：[Melo](https://dongyuan21.github.io/melo-game-creative-studio/)（[源码](https://github.com/dongyuan21/melo-game-creative-studio)）是下面这条链路里的三消工作台和 CLI。Agent 从设计源文件复用动画和材质，或按参考视频做成可编辑工程。arXiv技术报告：调用blender，操作AE。在GPT5.6时期达到成本和产量的优秀水平。论文：[arXiv:2612.17416](https://arxiv.org/abs/2612.17416)
 - **广告投放**：云端 Agent 在 Meta 和 TikTok 上做素材测试，自动投放，回收效果，并在日报里解释异常。
 - **简历**：[英文页](https://dongyuan21.github.io/resume/) · [中文 PDF](https://github.com/dongyuan21/dongyuan21/blob/main/resume-zh.pdf)
 
