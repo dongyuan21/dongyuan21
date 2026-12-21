@@ -25,7 +25,7 @@
 ---
 
 ### 🔭 What I'm Working On
-- **Casual puzzle creatives**: [Melo](https://dongyuan21.github.io/melo-game-creative-studio/) ([source](https://github.com/dongyuan21/melo-game-creative-studio)) is the match-3 studio and CLI in the pipeline below. An agent reuses animation and materials from design source files, or turns a reference video into an editable project. arXiv technical report: called Blender and operated AE, reaching a strong level of cost and output volume in the GPT-5.6 period. Paper: [arXiv:2612.17416](https://arxiv.org/abs/2612.17416)
+- **Casual puzzle creatives**: [Melo](https://dongyuan21.github.io/melo-game-creative-studio/) ([source](https://github.com/dongyuan21/melo-game-creative-studio)) is the match-3 studio and CLI in the pipeline below. An agent reuses animation and materials from design source files, or turns a reference video into an editable project. arXiv technical report: compared with diffusion models of the same period, the system operated AE and Blender to produce ad creatives, reaching a strong level of cost and output volume in the GPT-5.6 period. Paper: [arXiv:2612.17416](https://arxiv.org/abs/2612.17416)
 - **Paid UA**: A cloud agent tests creatives on Meta and TikTok, launches ads, collects performance, and explains anomalies in the daily report
 - **Resume**: [English CV](https://dongyuan21.github.io/resume/) · [中文 PDF](https://github.com/dongyuan21/dongyuan21/blob/main/resume-zh.pdf)
 
